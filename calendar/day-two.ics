@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Thapo and Palesa//EN
+BEGIN:VEVENT
+UID:day-two@thapo-palesa-wedding
+DTSTAMP:20261216T000000Z
+DTSTART:20270425T090000Z
+DTEND:20270425T150000Z
+SUMMARY:Thapo & Palesa – Traditional Ceremony
+LOCATION:Moletjie Flora\, Lethlothlong\, Limpopo
+END:VEVENT
+END:VCALENDAR

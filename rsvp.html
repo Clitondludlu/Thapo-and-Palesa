@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSVP – Thapo &amp; Palesa – 24 &amp; 25 April 2027</title>
+<meta name="description" content="Join Thapo Sekoaila and Palesa Matlebyane for their wedding on 24 and 25 April 2027, Limpopo Province.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar"></div>
+<header class="head">
+  <p class="head__meta"><span>April 24 – 25, 2027</span><span>Limpopo Province</span></p>
+  <a class="head__names" href="index.html">Thapo &amp; Palesa</a>
+  <nav class="head__nav" aria-label="Main"><a href="index.html">Welcome to our wedding!</a><a href="schedule.html">Schedule</a><a href="travel.html">Travel</a><a href="photos.html">Photos</a><a href="rsvp.html" aria-current="page">RSVP</a></nav>
+</header>
+<main>
+<div class="card card--rsvp">
+  <h1 class="sr-only">RSVP</h1>
+  <form id="rsvp-form" novalidate>
+    <div class="step1 box">
+      <p>Please enter the first and last name of one member of your party below. If you&rsquo;re responding for you and a guest (or your family), you&rsquo;ll be able to RSVP for your entire group on the next page.</p>
+      <label class="sr-only" for="name">First and last name</label>
+      <input id="name" name="name" type="text" placeholder="First and last name" autocomplete="name" required>
+      <button type="submit" class="btn">Continue</button>
+    </div>
+
+    <div class="step2" hidden>
+      <p class="greet">Thank you, <span id="greet-name"></span>. Who is coming with you?</p>
+      <label>Number of guests (including you)<input name="guests" type="number" min="1" max="20" value="1"></label>
+      <label>Names of the guests with you<textarea name="others" rows="2" placeholder="Optional"></textarea></label>
+      <fieldset>
+        <legend>Which days will you attend?</legend>
+        <label class="check"><input type="checkbox" name="day" value="Day One (Reception, Sat 24 April)" checked> Day one &ndash; The Reception</label>
+        <label class="check"><input type="checkbox" name="day" value="Day Two (Traditional Ceremony, Sun 25 April)" checked> Day two &ndash; Traditional Ceremony</label>
+        <label class="check"><input type="checkbox" name="day" value="Unable to attend"> Sorry, we can&rsquo;t make it</label>
+      </fieldset>
+      <button type="submit" class="btn">Send RSVP</button>
+    </div>
+
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <p class="form__error" id="form-error" role="alert" hidden></p>
+    <p class="form__ok" id="form-ok" role="status" hidden>Thank you! Your RSVP has been sent. We can&rsquo;t wait to celebrate with you.</p>
+  </form>
+  <p class="phone small muted">Prefer to RSVP by phone or email? Matsie <a href="tel:+27767042025">076 704 2025</a> &nbsp;|&nbsp; Tshidi <a href="tel:+27731913785">073 191 3785</a> &nbsp;|&nbsp; <a href="mailto:thaposekoaila@gmail.com">thaposekoaila@gmail.com</a></p>
+</div>
+</main>
+<footer class="footer">
+  <p>Thapo &amp; Palesa &nbsp;|&nbsp; 24 &amp; 25 April 2027</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
